@@ -1,0 +1,20 @@
+# 核心环境（Python >= 3.13 必需，新版 nes-py 只有 3.13/3.14 的 Windows wheel）
+gym-super-mario-bros>=9.1.0
+gymnasium>=1.0
+nes-py>=9.0.1
+
+# 深度学习
+torch>=2.2
+
+# 训练/评估
+numpy
+opencv-python
+matplotlib
+tqdm
+pillow
+
+# PPO（stable-baselines3，阶段 3）
+stable-baselines3
+
+# Web 界面（阶段 4）
+flask
